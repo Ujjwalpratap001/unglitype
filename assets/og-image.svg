@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="600" y="215" font-family="Arial, Helvetica, sans-serif" font-size="118" font-weight="bold" fill="#ffffff" text-anchor="middle">Ungli<tspan fill="url(#acc)">Type</tspan></text>
+  <text x="600" y="300" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#cbd5e1" text-anchor="middle">Ungli chalao, speed badhao!</text>
+  <text x="600" y="400" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#94a3b8" text-anchor="middle">Learn &#183; Practice &#183; Compete &#183; Govt. Job Practice</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    <rect x="330" y="460" width="150" height="64" rx="12" fill="#e2e8f0"/><text x="405" y="503">A</text>
+    <rect x="495" y="460" width="150" height="64" rx="12" fill="#f59e0b"/><text x="570" y="503">S</text>
+    <rect x="660" y="460" width="150" height="64" rx="12" fill="#e2e8f0"/><text x="735" y="503">D</text>
+    <rect x="825" y="460" width="150" height="64" rx="12" fill="#e2e8f0"/><text x="900" y="503">F</text>
+  </g>
+</svg>
