@@ -18,3 +18,27 @@ merged here when they arrive. No visit claims are made until then.
 | TypingStudy | Learning | Step-by-step lessons | Curriculum with objectives per lesson |
 
 No proprietary code, logos, layouts, illustrations or content copied. All passages are original.
+
+## Batch 2 — visited/interacted as guest (2026-12-26, no sign-up)
+- **TypeRacer**: one prominent Enter Race CTA, immediate guest race, countdown, opponent lanes above
+  passage, current word underlined, separate input line, live position. → UngliType Ghost Racer lanes vs
+  own-best pace, rematch via Play again.
+- **Ratatype**: learning gated by free account (blocked, noted); guest test with duration selector,
+  passage blurred until click-to-start, large clean passage, current-char highlight; WPM/CPM/accuracy/
+  errors/rankings, tiered Bronze–Diamond certificates. → UngliType badges/XP tiers + shareable result;
+  never claim an official certificate.
+- **Nitro Type**: Play-as-guest prominent, 5 lanes, type in passage, live place/WPM, boost/garage/shop/
+  events/teams rewards (account-gated persistence), bright classroom-friendly. → UngliType XP/streak/
+  daily rewards, original games, no copied cars/shop.
+- **TypingTest.com**: configurator (duration 30s–10m, difficulty, text type), net/gross WPM + accuracy +
+  error rate explained, Normal/Pro/Phone modes (explicit phone mode), current word coloured, input echoed
+  below, heavy ads. → UngliType configurator chips remembered locally, explained metrics, mobile layout.
+- **TypingStudy**: 15 lessons progressively adding keys, finger diagram, exercise lines, live signs/
+  progress/WPM/errors/accuracy/time, on-screen keyboard target highlight, many languages/layouts;
+  ad-heavy, dated. → UngliType incremental curriculum home-row→rows→numbers/symbols, finger hints, EN/HI.
+
+Adopted patterns: zero-friction guest start (no account wall before first test); focus mode with clear
+current character, live HUD, instant restart (Tab+Enter); configurator chips; results that teach
+(net vs gross, error/weak-key analysis, next lesson, shareable result); progression loop
+(lessons/streaks/XP/daily challenge); phone-friendly responsive typing.
+Batch 1 (Monkeytype/TypingClub/Keybr/Typing.com/10FastFingers) research pending at time of writing.
