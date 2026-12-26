@@ -1,0 +1,15 @@
+{
+ "name": "UngliType",
+ "short_name": "UngliType",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#0f172a",
+ "theme_color": "#f59e0b",
+ "icons": [
+  {
+   "src": "assets/logo.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

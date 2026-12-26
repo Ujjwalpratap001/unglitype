@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ujjwalpratap001.github.io/unglitype/sitemap.xml

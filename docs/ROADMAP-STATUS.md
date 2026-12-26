@@ -1,0 +1,14 @@
+# Roadmap Status
+- Phase 0 Audit: DONE (docs/AUDIT.md)
+- Phase 1 Foundation/branding/home/about/footer: DONE
+- Phase 2 Core typing engine + tests: DONE
+- Phase 3 Seven themes + KeyboardShortcutThemeCard: DONE
+- Phase 4 Learn (5 levels/30 lessons/finger keyboard/stars): DONE
+- Phase 5 Smart Practice (key tracking/heatmap/adaptive/recommendations): DONE
+- Phase 6 Compete (5 games incl. ghost + daily; device leaderboard): DONE. Live multiplayer + global leaderboard: PENDING backend (documented, not faked)
+- Phase 7 Govt. Job Practice (categories, EN/HI mocks, modes, dashboard; official reqs marked unverified): DONE
+- Phase 8 Guest profile/progress/history/heatmap/streak/XP/badges/export-import: DONE. Cloud auth/sync: PENDING backend
+- Phase 9 SEO landing pages/sitemap/robots/structured data/creator attribution: DONE
+- Phase 10 Polish/responsive/accessibility: DONE (screenshot QA)
+- Phase 11 QA: unit tests + headless flows + screenshots (see final report)
+- Phase 12 GitHub push main + Pages verification: see final report
